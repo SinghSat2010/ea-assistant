@@ -1,0 +1,17 @@
+# General
+.DS_Store
+.env
+*.log
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+
+# Python
+server/venv/
+clients/chatbot/venv/
+clients/cli/venv/
+
+# Node
+clients/web-app/node_modules/
+clients/web-app/build/
